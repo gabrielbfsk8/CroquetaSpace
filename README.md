@@ -29,7 +29,7 @@ Todas las imágenes utilizadas en este proyecto se encuentran en la carpeta `img
 | `croqueta-romantica.jpg` | Olena Bohovyk | Pexels | Licencia Pexels (Uso gratuito) |
 | `croqueta-suprema.jpg` | Tima Miroshnichenko | Pexels | Licencia Pexels (Uso gratuito) |
 | `croqueta-tapa.jpg` | Fotografía gastronómica | Unsplash / Pexels | Uso gratuito sin atribución obligatoria |
-| `el-grumo.png` *(si se usa)* | Generación propia (Google Gemini) | IA | Uso libre |
+
 
 ## Licencia del proyecto
 El código y los textos originales de **CroquetaSpace** se publican bajo una licencia [Creative Commons Reconocimiento-NoComercial 4.0 Internacional (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.es).
