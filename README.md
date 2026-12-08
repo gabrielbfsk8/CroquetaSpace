@@ -1,26 +1,27 @@
-CroquetaSpace
+# CroquetaSpace
+
 ¡Bienvenidos a CroquetaSpace! Esta es una página web sobre croquetas que hemos creado como proyecto para la asignatura de TIC.
 
-Estructura
-Inicio (index.html): presentación de CroquetaSpace y acceso a las diferentes secciones.
+## Estructura
 
-Croquetas (croquetas.html): información sobre distintas variedades de croquetas.
+* **Inicio (`index.html`):** presentación de CroquetaSpace y acceso a las diferentes secciones.
+* **Croquetas (`croquetas.html`):** información sobre distintas variedades de croquetas.
+* **El muro (`muro.html`):** espacio que simula publicaciones de una red social.
+* **Únete (`formulario.html`):** formulario para crear un perfil ficticio.
+* **Recetas (`recetas.html`):** recopilación de recetas relacionadas con las croquetas.
 
-El muro (muro.html): espacio que simula publicaciones de una red social.
+El estilo se compila en `style.css`.
 
-Únete (formulario.html): formulario para crear un perfil ficticio.
+## Tecnologías utilizadas
 
-Recetas (recetas.html): recopilación de recetas relacionadas con las croquetas.
-
-El estilo se compila en style.css
-
-Tecnologías utilizadas
 Para realizar este proyecto hemos utilizado:
 
-HTML para crear las páginas.
-CSS para darles estilo y organizar el contenido.
-Imágenes
-Las imágenes utilizadas están guardadas en la carpeta \img. A continuación se detallan sus créditos y fuentes originales:
+* **HTML** para crear las páginas.
+* **CSS** para darles estilo y organizar el contenido.
+
+## Imágenes
+
+Las imágenes utilizadas están guardadas en la carpeta `\img`. A continuación se detallan sus créditos y fuentes originales:
 
 | Archivo | Autor / Fuente | Plataforma | Licencia |
 | :--- | :--- | :--- | :--- |
@@ -34,11 +35,13 @@ Las imágenes utilizadas están guardadas en la carpeta \img. A continuación se
 | `croqueta-suprema.jpg` | Tima Miroshnichenko | Pexels | Licencia Pexels (Uso gratuito) |
 | `croqueta-tapa.jpg` | Fotografía gastronómica | Unsplash / Pexels | Uso gratuito |
 
-Cómo abrir la página
-Solo hay que descargar el proyecto y abrir el archivo index.html en un navegador.
+## Cómo abrir la página
 
-Autores
-gabrielbfsk8 Gabriel Barbosa Fernandes
-Matoxdron Mateus Barbosa Fernandes
-carmenproprogramadora Carmen Porcel de la Torre
-Salafer0401 - Santiago Alaminos Fernandes
+Solo hay que descargar el proyecto y abrir el archivo `index.html` en un navegador.
+
+## Autores
+
+* **gabrielbfsk8** - Gabriel Barbosa Fernandes
+* **Matoxdron** - Mateus Barbosa Fernandes
+* **carmenproprogramadora** - Carmen Porcel de la Torre
+* **Salafer0401** - Santiago Alaminos Fernandes
