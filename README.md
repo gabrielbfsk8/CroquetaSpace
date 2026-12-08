@@ -1,14 +1,40 @@
-# CroquetaSpace - Red social de croquetas
-Trabajo para TICS de segundo bach
-IES PM - GRANADA (noviembre-diciembre 2026)
+# CroquetaSpace
 
-Grupo compuesto por:
-gabrielbfsk8 - Gabriel Barbosa Fernandes
+¡Bienvenidos a CroquetaSpace! Esta es una página web sobre croquetas que hemos creado como proyecto para la asignatura de TIC.
 
-Salafer0410 - Santiago Alaminos Fernández
+## Estructura
 
-carmenproproprogramadora - Carmen Porcel de la Torre
+Inicio (`index.html`): presentación de CroquetaSpace y acceso a las diferentes secciones.
 
-Matoxdron - Mateus Barbosa Fernandes
+Croquetas (`croquetas.html`): información sobre distintas variedades de croquetas.
 
-carpeta /img tiene las fotos de cada pestaña
+El muro (`muro.html`): espacio que simula publicaciones de una red social.
+
+Únete (`formulario.html`): formulario para crear un perfil ficticio.
+
+Recetas (`recetas.html`): recopilación de recetas relacionadas con las croquetas.
+
+El estilo se compila en `style.css`
+
+
+## Tecnologías utilizadas
+
+Para realizar este proyecto hemos utilizado:
+
+- HTML para crear las páginas.
+- CSS para darles estilo y organizar el contenido.
+
+## Imágenes
+
+Las imágenes utilizadas están guardadas en la carpeta `\img`. Los créditos y las fuentes originales se añadirán cuando estén comprobados.
+
+## Cómo abrir la página
+
+Solo hay que descargar el proyecto y abrir el archivo `index.html` en un navegador.
+
+## Autores
+
+- `gabrielbfsk8` Gabriel Barbosa Fernandes
+- `Matoxdron` Mateus Barbosa Fernandes
+- `carmenproprogramadora` Carmen Porcel de la Torre
+- `Salafer0401` - Santiago Alaminos Fernandes
