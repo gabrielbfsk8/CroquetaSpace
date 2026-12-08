@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CroquetaSpace: la red social para amantes de las croquetas. Conoce croquetas, comparte opiniones y encuentra a tu media croqueta.">
+    <title>CroquetaSpace | Tu red social croquetera</title>
+
+    <!-- Hoja de estilos externa compartida por todas las páginas -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Enlace para saltar directamente al contenido con el teclado -->
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+    <header>
+        <p class="aviso">¡¡¡BIENVENIDO/A A INTERNET, CROQUETERO/A!!!</p>
+
+        <div class="cabecera">
+            <h1>CROQUETASPACE</h1>
+            <p class="eslogan">La red social donde todo el mundo tiene algo que rebozar.</p>
+        </div>
+
+        <!-- Este menú debe repetirse, sin cambios, en las otras páginas -->
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html" aria-current="page">Inicio</a></li>
+                <li><a href="croquetas.html">Croquetas</a></li>
+                <li><a href="muro.html">El muro</a></li>
+                <li><a href="formulario.html">Únete</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <section class="bienvenida" aria-labelledby="titulo-bienvenida">
+            <h2 id="titulo-bienvenida">¡Tu mundo, tu gente, tus croquetas!</h2>
+
+            <p>
+                ¿Cansado de las redes sociales aburridas? ¿Tus amigos no entienden
+                tu pasión por la bechamel? Has llegado al lugar adecuado.
+                En <strong>CroquetaSpace</strong> podrás descubrir nuevas croquetas,
+                compartir tus opiniones y conocer a personas con tus mismos gustos.
+            </p>
+
+            <p>
+                Porque una vida sin croquetas es una vida sin sentido.
+                <strong>¡Regístrate y empieza a rebozar!</strong>
+            </p>
+
+            <a class="boton" href="formulario.html">¡Quiero unirme!</a>
+        </section>
+
+        <section class="croqueta-destacada" aria-labelledby="titulo-destacada">
+            <h2 id="titulo-destacada">Croqueta destacada de la semana:</h2>
+            <article>
+
+                <!-- Guardad la imagen en una carpeta llamada img.
+                    Sustituid el archivo por una fotografía con licencia adecuada. -->
+                <figure>
+                    <img
+                        src="img/croqueta-destacada.jpg"
+                        alt="Croqueta dorada y crujiente, recién preparada, sobre un plato."
+                        width="600"
+                        height="400"
+                    >
+                    <figcaption>
+                        Nuestra estrella de la semana: la clásica croqueta de jamón.
+                        Crujiente por fuera, cremosa por dentro.
+                    </figcaption>
+                </figure>
+
+                <h3>Nombre: Don Croquetón</h3>
+                <p><strong>Estado:</strong> Disponible emocionalmente (y recién frito).</p>
+                <p><strong>Descripción:</strong> Tradicional, elegante y con un interior que enamora.</p>
+            </article>
+        </section>
+
+        <section class="novedades" aria-labelledby="titulo-novedades">
+            <h2 id="titulo-novedades">¿Qué está pasando en CroquetaSpace?</h2>
+
+            <article>
+                <h3>El cotilleo croquetero</h3>
+                <p>
+                    Se rumorea que la croqueta de queso está intentando quitarle
+                    el puesto a la de jamón. La tensión en la cocina es máxima.
+                </p>
+            </article>
+
+            <article>
+                <h3>Tu misión de hoy</h3>
+                <p>Encuentra tu media croqueta y responde a la gran pregunta:</p>
+                <ul>
+                    <li>¿Eres del equipo jamón?</li>
+                    <li>¿Defiendes la croqueta de cocido?</li>
+                    <li>¿Te atreves con sabores más experimentales?</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="clasificacion" id="clasificacion" aria-labelledby="titulo-clasificacion">
+            <h2 id="titulo-clasificacion">La clasificación oficial de croquetas</h2>
+            <p>Estos son los resultados de nuestra encuesta totalmente científica y nada sospechosa.</p>
+            <article>
+                <table>
+                    <caption>Ranking provisional de las croquetas favoritas de la comunidad:</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Posición</th>
+                            <th scope="col">Tipo de croqueta</th>
+                            <th scope="col">Puntos</th>
+                            <th scope="col">Nivel de popularidad</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1.º</td>
+                            <td>Jamón</td>
+                            <td>98</td>
+                            <td>Legendaria</td>
+                        </tr>
+                        <tr>
+                            <td>2.º</td>
+                            <td>Cocido</td>
+                            <td>87</td>
+                            <td>Muy querida</td>
+                        </tr>
+                        <tr>
+                            <td>3.º</td>
+                            <td>Queso</td>
+                            <td>79</td>
+                            <td>En ascenso</td>
+                        </tr>
+                        <tr>
+                            <td>4.º</td>
+                            <td>Setas</td>
+                            <td>65</td>
+                            <td>De culto</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+        </section>
+
+        <section class="enlaces-interes" aria-labelledby="titulo-enlaces">
+            <h2 id="titulo-enlaces">Explora el universo croquetero</h2>
+            <p>
+                ¿Quieres aprender más sobre el origen de este manjar?
+                Puedes consultar
+                <a href="https://es.wikipedia.org/wiki/Croqueta" target="_blank" rel="noopener noreferrer">
+                    este artículo sobre las croquetas
+                </a>.
+            </p>
+            <p>
+                También puedes visitar las demás secciones desde el menú superior:
+                <a href="croquetas.html">descubre las croquetas</a>,
+                <a href="muro.html">visita el muro</a> o
+                <a href="formulario.html">únete a la comunidad</a>.
+                También puedes consultar el <a href="#clasificacion">ranking de croquetas</a>
+                de esta misma página.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>★ CroquetaSpace © 2026 ★</p>
+        <p>Hecho con amor y mucha bechamel.</p>
+        <p>Proyecto educativo de creación de páginas web.</p>
+
+        <p><a href="#contenido">Volver arriba</a></p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Únete a CroquetaSpace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="cabecera">
+            <h1>CROQUETASPACE</h1>
+            <p class="eslogan">La red social donde todo el mundo tiene algo que rebozar.</p>
+        </div>
+
+        <nav>
+            <!-- Aquí va el mismo menú de navegación que en index.html -->
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="croquetas.html">Croquetas</a></li>
+                <li><a href="muro.html">El muro</a></li>
+                <li><a href="formulario.html" aria-current="page">Únete</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- FORMULARIO DE REGISTRO -->
+        <section class="registro" id="formulario">
+            <h2>¡Únete a CroquetaSpace!</h2>
+            <p>Crea tu perfil croquetero. Todos los campos con * son obligatorios.</p>
+
+            <form action="#" method="post">
+
+                <p>
+                    <label>Apodo *
+                        <input type="text" required>
+                    </label>
+                </p>
+
+                <p>
+                    <label>Correo electrónico *
+                        <input type="email" required>
+                    </label>
+                </p>
+
+                <p>
+                    <label>Contraseña *
+                        <input type="password" required>
+                    </label>
+                </p>
+
+                <p>
+                    <label>Croqueta favorita
+                        <select>
+                            <option>Jamón</option>
+                            <option>Cocido</option>
+                            <option>Queso</option>
+                            <option>Setas</option>
+                        </select>
+                    </label>
+                </p>
+
+                <h3>Tu estado sentimental</h3>
+                <p><label><input type="radio" name="estado" checked> Disponible y recién frito/a</label></p>
+                <p><label><input type="radio" name="estado"> Buscando a mi media croqueta</label></p>
+
+                <h3>Tus aficiones</h3>
+                <p><label><input type="checkbox"> Rebozar cosas</label></p>
+                <p><label><input type="checkbox"> Discutir sobre bechamel</label></p>
+
+                <p>
+                    <label>Preséntate
+                        <textarea rows="5"></textarea>
+                    </label>
+                </p>
+
+                <button type="submit">¡Crear mi perfil!</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>★ CroquetaSpace © 2026 ★</p>
+        <p>Hecho con amor y mucha bechamel.</p>
+        <p>Proyecto educativo de creación de páginas web.</p>
+
+    </footer>
+
+</body>
+</html>

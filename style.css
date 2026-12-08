@@ -1,0 +1,295 @@
+@import url('https://fonts.googleapis.com/css2?family=Pirata+One&display=swap');
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 15px;
+    margin-right: 50px;
+    background-color: #080008;
+    background-image:
+        radial-gradient(circle, #ff1493 1px, transparent 2px),
+        linear-gradient(135deg, #180018, #000000, #26001c);
+    background-size: 35px 35px, 100% 100%;
+    color: white;
+    font-family: 'Franklin Gothic Medium', Arial, sans-serif;
+}
+
+/* TÍTULOS SECUNDARIOS */
+body h2,
+body h3 {
+    color: #ff93d4;
+    text-shadow:
+        0 0 10px #cba2b8,
+        0 0 20px #ff1493;
+    text-decoration: underline;
+}
+
+/* CABECERA */
+header {
+    background: #050505;
+    padding: 22px;
+    text-align: center;
+    border-bottom: 3px solid #ff1493;
+}
+
+header h1 {
+    font-family: 'Pirata One', cursive;
+    font-size: 76px;
+    color: #ff45b5;
+    letter-spacing: 4px;
+    text-shadow:
+        0 0 5px #ff1493,
+        0 0 15px #ff1493,
+        0 0 30px #ff007f,
+        0 0 50px #ff1493,
+        3px 3px 0 #4b0033;
+    margin: 0;
+    animation: gothicGlow 2s infinite alternate;
+}
+
+/* MENÚ DE NAVEGACIÓN: PESTAÑAS SUPERIORES */
+
+header nav {
+    margin-top: 20px;
+    background-color: #10000d;
+    border-top: 2px solid #ff1493;
+    border-bottom: 3px solid #ff1493;
+    box-shadow: 0 0 15px #ff1493;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li::before {
+    content: none;
+}
+
+nav a {
+    display: block;
+    padding: 14px 25px;
+    color: #ff69b4;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.3s;
+    border-right: 1px solid #4b0033;
+}
+
+nav a:hover {
+    background-color: #ff1493;
+    color: black;
+    text-shadow: 0 0 8px white;
+    box-shadow: 0 0 15px #ff1493;
+}
+
+    /* Pestaña de la página actual */
+    nav a[aria-current="page"] {
+        background-color: #4b0033;
+        color: white;
+        box-shadow: inset 0 -3px 0 #ff1493;
+        text-shadow: 0 0 8px #ff1493;
+    }
+
+    /* Accesibilidad: indicador al navegar con teclado */
+    nav a:focus-visible {
+        outline: 3px solid yellow;
+        outline-offset: -3px;
+    } 
+
+/* IMÁGENES */
+img {
+    border: 3px solid #ff1493;
+    padding: 5px;
+    background: linear-gradient(
+        45deg,
+        black,
+        #ff1493,
+        black,
+        #ff69b4
+    );
+    box-shadow:
+        4px 4px 0 white,
+        0 0 15px #ff1493;
+}
+
+/* TEXTO */
+p {
+    line-height: 1.5;
+}
+
+strong {
+    color: #ff0099;
+}
+
+.highlight {
+    color: #ff69b4;
+    font-weight: bold;
+}
+
+/* LISTAS */
+ul {
+    list-style: none;
+    padding-left: 20px;
+}
+
+main ul li::before {
+    content: "★ ";
+    color: #ff1493;
+    text-shadow: 0 0 6px #ff1493;
+    font-size: 16px;
+}
+
+/* ENLACES */
+a {
+    color: #ff69b4;
+}
+
+a:hover {
+    color: white;
+}
+
+/* TABLAS */
+
+table td,
+table th {
+    padding: 12px;
+}
+
+caption {
+    text-align: left;
+    font-family: cursive;
+    font-style: italic;
+    font-weight: bolder;
+}
+
+/* FOOTER */
+footer {
+    background: #050505;
+    border-top: 3px solid #ff1493;
+    color: #ff69b4;
+    text-align: center;
+    padding: 22px;
+    margin-top: 30px;
+    margin-bottom: 0;
+    text-shadow: 0 0 8px #ff1493;
+}
+
+/* ANIMACIÓN DEL TÍTULO */
+@keyframes gothicGlow {
+    from {
+        text-shadow:
+            0 0 5px #ff1493,
+            0 0 10px #ff1493,
+            0 0 20px #ff1493,
+            3px 3px 0 #4b0033;
+    }
+
+    to {
+        text-shadow:
+            0 0 10px #ff69b4,
+            0 0 25px #ff1493,
+            0 0 45px #ff007f,
+            0 0 65px #ff1493,
+            3px 3px 0 #4b0033;
+    }
+}
+
+/* PARA EL FORMULARIO (CLASS: .REGISTRO) */
+.registro {
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 30px;
+    background-color: #10000d;
+    border: 2px solid #ff1493;
+    box-shadow: 0 0 15px #ff1493;
+}
+
+.registro h2 {
+    text-align: center;
+}
+
+.registro form p {
+    margin-bottom: 20px;
+}
+
+.registro label {
+    display: block;
+    color: #ff93d4;
+    font-weight: bold;
+}
+
+.registro input:not([type="radio"]):not([type="checkbox"]),
+.registro select,
+.registro textarea {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    padding: 10px;
+    background-color: #050505;
+    color: white;
+    border: 1px solid #ff1493;
+}
+
+.registro input[type="radio"],
+.registro input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+.registro button {
+    padding: 12px 22px;
+    background-color: #ff1493;
+    color: black;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.registro button:hover {
+    background-color: #ff69b4;
+}
+
+/* CAJAS DE LAS PUBLICACIONES DEL MURO */
+main article {
+    background-color: #10000d;
+    border: 2px solid #ff1493;
+    box-shadow: 0 0 12px #ff1493;
+    padding: 20px;
+    margin: 25px auto;
+    max-width: 750px;
+}
+
+main article h3 {
+    margin-top: 0;
+    color: #ff69b4;
+}
+
+main article img {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    min-height: 180px;
+    margin: 15px auto;
+    object-fit: contain;
+}
+
+main article p:last-child {
+    color: #ff69b4;
+    font-weight: bold;
+    border-top: 1px solid #4b0033;
+    padding-top: 12px;
+}
