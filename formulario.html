@@ -8,6 +8,7 @@
 </head>
 
 <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
 
     <header>
         <div class="cabecera">
@@ -15,7 +16,7 @@
             <p class="eslogan">La red social donde todo el mundo tiene algo que rebozar.</p>
         </div>
 
-        <nav>
+        <nav aria-label="Navegación principal">
             <!-- Aquí va el mismo menú de navegación que en index.html -->
             <ul>
                 <li><a href="index.html">Inicio</a></li>
@@ -27,36 +28,36 @@
         </nav>
     </header>
 
-    <main>
+    <main id="contenido">
 
         <!-- FORMULARIO DE REGISTRO -->
         <section class="registro" id="formulario">
             <h2>¡Únete a CroquetaSpace!</h2>
-            <p>Crea tu perfil croquetero. Todos los campos con * son obligatorios.</p>
+            <p id="aviso-formulario">Crea tu perfil croquetero. Todos los campos con * son obligatorios. Este formulario es una demostración visual y no guarda ni envía los datos.</p>
 
-            <form action="#" method="post">
+            <form action="#" method="post" aria-describedby="aviso-formulario">
 
                 <p>
                     <label>Apodo *
-                        <input type="text" required>
+                        <input type="text" id="apodo" name="apodo" autocomplete="nickname" required>
                     </label>
                 </p>
 
                 <p>
                     <label>Correo electrónico *
-                        <input type="email" required>
+                        <input type="email" id="correo" name="correo" autocomplete="email" required>
                     </label>
                 </p>
 
                 <p>
                     <label>Contraseña *
-                        <input type="password" required>
+                        <input type="password" id="contrasena" name="contrasena" autocomplete="new-password" required>
                     </label>
                 </p>
 
                 <p>
                     <label>Croqueta favorita
-                        <select>
+                        <select id="favorita" name="favorita">
                             <option>Jamón</option>
                             <option>Cocido</option>
                             <option>Queso</option>
@@ -65,17 +66,21 @@
                     </label>
                 </p>
 
-                <h3>Tu estado sentimental</h3>
-                <p><label><input type="radio" name="estado" checked> Disponible y recién frito/a</label></p>
-                <p><label><input type="radio" name="estado"> Buscando a mi media croqueta</label></p>
+                <fieldset>
+                    <legend>Tu estado sentimental</legend>
+                    <p><label><input type="radio" name="estado" value="disponible" checked> Disponible y recién frito/a</label></p>
+                    <p><label><input type="radio" name="estado" value="buscando"> Buscando a mi media croqueta</label></p>
+                </fieldset>
 
-                <h3>Tus aficiones</h3>
-                <p><label><input type="checkbox"> Rebozar cosas</label></p>
-                <p><label><input type="checkbox"> Discutir sobre bechamel</label></p>
+                <fieldset>
+                    <legend>Tus aficiones</legend>
+                    <p><label><input type="checkbox" name="aficiones" value="rebozar"> Rebozar cosas</label></p>
+                    <p><label><input type="checkbox" name="aficiones" value="bechamel"> Discutir sobre bechamel</label></p>
+                </fieldset>
 
                 <p>
                     <label>Preséntate
-                        <textarea rows="5"></textarea>
+                        <textarea id="presentacion" name="presentacion" rows="5"></textarea>
                     </label>
                 </p>
 
