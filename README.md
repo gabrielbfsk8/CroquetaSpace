@@ -11,4 +11,4 @@ carmenproproprogramadora - Carmen Porcel de la Torre
 
 Matoxdron - Mateus Barbosa Fernandes
 
-carpeta /img tiene fotos de todos menos de la pestaña receta.
+carpeta /img tiene las fotos de cada pestaña
