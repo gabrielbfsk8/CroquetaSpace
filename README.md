@@ -44,4 +44,4 @@ Solo hay que descargar el proyecto y abrir el archivo `index.html` en un navegad
 * `gabrielbfsk8` - Gabriel Barbosa Fernandes
 * `Matoxdron` - Mateus Barbosa Fernandes
 * `carmenproprogramadora` - Carmen Porcel de la Torre
-* `Salafer0401` - Santiago Alaminos Fernandes
+* `Salafer0401` - Santiago Alaminos Fernández
