@@ -38,6 +38,7 @@ Las imágenes utilizadas están guardadas en la carpeta `\img`. A continuación 
 ## Cómo abrir la página
 
 Solo hay que descargar el proyecto y abrir el archivo `index.html` en un navegador.
+Esta publicada también en GitHub Pages. Se puede acceder mediante el siguiente enlace: https://gabrielbfsk8.github.io/CroquetaSpace/
 
 ## Autores
 
