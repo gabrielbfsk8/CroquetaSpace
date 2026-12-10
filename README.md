@@ -1,4 +1,4 @@
-# CroquetaSpace
+# CroquetaSpace 
 
 ¡Bienvenidos a CroquetaSpace! Esta es una página web sobre croquetas que hemos creado como proyecto para la asignatura de TIC.
 
